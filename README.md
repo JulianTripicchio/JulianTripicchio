@@ -51,14 +51,5 @@ Im 21 years old. I am looking for new knowledge and improving that already acqui
 
 <a href="mailto:juliantripicchio01@gmail.com">	![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)</a>
 <a href="https://www.linkedin.com/in/julian-tripicchio/">![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)</a>
-
-<h2>⚙️GitHub Analytics</h2>
-
-<p>
-<a href="https://github.com/AVS1508">
-   <img style ="display: inline-block; vertical-align: middle;" height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=JulianTripicchio&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img style ="display: inline-block; vertical-align: middle;" height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=JulianTripicchio&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
  
 
